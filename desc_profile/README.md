@@ -85,6 +85,12 @@ Ces fichiers sont dans `figures_k4/` et `figures_k5/`. `dept` et `code_cr` n'ont
 - `empile_dept_complet.png` : part de chaque profil dans chaque département ;
 - `empile_rdv.png` : rendez-vous acceptés ou non dans chaque profil.
 
+## Distribution des catégories
+
+Barres empilées à 100 %, une par profil : `empile_risque.png`, `empile_chgt_dir.png`, `empile_type_com.png`, `empile_actionnaire.png`, `empile_forme_jur_simpl.png`, `empile_activite.png`. Au-delà de 12 modalités, les plus rares sont regroupées dans « Modalités rares ».
+
+Les six diagrammes sont réunis dans `empile_toutes_categories.png`.
+
 ## Limite
 
 La séparation entre les groupes est faible (score de silhouette de 0,10 à 0,15 selon k). Les profils indiquent des tendances, pas des catégories nettement distinctes.

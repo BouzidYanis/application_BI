@@ -1,0 +1,43 @@
+|--- actionnaire_entreprise <= 0.50
+|   |--- forme_jur_simpl_Société par actions simplifiée <= 0.50
+|   |   |--- type_com_Pôle urbain <= 0.50
+|   |   |   |--- activite_Construction : Travaux divers. Menuiserie. Miroiterie <= 0.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- activite_Construction : Travaux divers. Menuiserie. Miroiterie >  0.50
+|   |   |   |   |--- class: 1
+|   |   |--- type_com_Pôle urbain >  0.50
+|   |   |   |--- effectif <= 27.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- effectif >  27.50
+|   |   |   |   |--- class: 0
+|   |--- forme_jur_simpl_Société par actions simplifiée >  0.50
+|   |   |--- effectif <= 37.50
+|   |   |   |--- evo_effectif <= -0.37
+|   |   |   |   |--- class: 0
+|   |   |   |--- evo_effectif >  -0.37
+|   |   |   |   |--- class: 0
+|   |   |--- effectif >  37.50
+|   |   |   |--- activite_Construction : Travaux divers. Menuiserie. Miroiterie <= 0.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- activite_Construction : Travaux divers. Menuiserie. Miroiterie >  0.50
+|   |   |   |   |--- class: 1
+|--- actionnaire_entreprise >  0.50
+|   |--- ca_total_FL <= 12823.50
+|   |   |--- ca_export_FK <= 0.50
+|   |   |   |--- activite_Construction : Travaux divers. Menuiserie. Miroiterie <= 0.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- activite_Construction : Travaux divers. Menuiserie. Miroiterie >  0.50
+|   |   |   |   |--- class: 0
+|   |   |--- ca_export_FK >  0.50
+|   |   |   |--- ca_export_FK <= 338.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- ca_export_FK >  338.50
+|   |   |   |   |--- class: 0
+|   |--- ca_total_FL >  12823.50
+|   |   |--- evo_effectif <= -0.29
+|   |   |   |--- class: 1
+|   |   |--- evo_effectif >  -0.29
+|   |   |   |--- ratio_benef <= 6.80
+|   |   |   |   |--- class: 0
+|   |   |   |--- ratio_benef >  6.80
+|   |   |   |   |--- class: 0

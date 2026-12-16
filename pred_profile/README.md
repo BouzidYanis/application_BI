@@ -16,7 +16,7 @@ Un **arbre de décision de profondeur 6** est utilisé, parce qu'il est interpr�
 | `preparation.py` | Sélection des variables, nécessaire avant toute prédiction |
 | `modele_profil.joblib` | Arbre retenu |
 | `regles_arbre.txt` | Toutes les règles de l'arbre |
-| `arbre_profils.png` | Dessin des premiers niveaux de l'arbre |
+| `arbre_profils.png` | Dessin de l'arbre complet (aussi en `arbre_profils.svg`, à zoomer) |
 | `importance_variables.png` | Variables les plus utilisées |
 | `matrice_confusion.png` | Erreurs sur le jeu de test |
 | `comparaison_profondeurs.csv` | Précision selon la profondeur |
