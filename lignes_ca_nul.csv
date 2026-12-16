@@ -1,0 +1,176 @@
+ligne_csv,code_cr,dept,effectif,ca_total_FL,ca_export_FK,risque,endettement,evo_benefice,ratio_benef,evo_effectif,evo_risque,age,type_com,activite,actionnaire,forme_jur_simpl,chgt_dir,rdv
+646,GRAA,69,12,0,0.0,8-10,0.4799217822,8.9584569733,2.9676030109,0.0,0.0,34,Pôle urbain,Services. Location. Immobilier,entreprise,Société en nom collectif,0.0,0
+1527,GOC,31,8,0,0.0,8-10,0.4674099485,0.1496431086,2.7007991217,-0.333,-2.0,32,Espace à dominante rurale,Hotels et restaurants,pas d'actionnaire,SARL,1.0,0
+3035,GNE,59,33,0,0.0,8-10,0.2941176471,0.1584269715,3.2669962327,0.0,0.0,30,Pôle urbain,Commerce de gros et intermédiaires du commerce,entreprise,Société par actions simplifiée,,0
+3121,GAM,13,114,0,0.0,8-10,0.9733740725,0.7966804979,3.1722056601,0.0,0.0,29,Pôle urbain,Santé et action sociale. services sociaux. éducation. autres,pas d'actionnaire,SARL,0.0,0
+3338,GCA,87,17,0,0.0,8-10,0.4067039106,0.2173913043,3.6800192155,0.0,0.0,29,Pôle urbain,Hotels et restaurants,pas d'actionnaire,SARL,0.0,0
+3644,GPVL,77,11,0,0.0,8-10,1.0,-1.0,3.0696131815,0.0,0.0,29,Commune monopolarisée,Construction : Travaux divers. Menuiserie. Miroiterie,pas d'actionnaire,SARL,0.0,0
+4601,GOC,64,10,0,0.0,8-10,1.0,0.6,2.5708334862,0.0,0.0,27,Commune monopolarisée,Services. Location. Immobilier,pas d'actionnaire,SARL,0.0,0
+4760,GCA,33,10,0,0.0,8-10,0.8571428571,0.3636363636,3.705181583,0.0,0.0,27,Pôle urbain,Commerce de gros et intermédiaires du commerce,pas d'actionnaire,SARL,0.0,0
+5970,GRAA,38,19,0,0.0,8-10,0.9714285714,0.7142857143,3.781950846,0.0,0.0,25,Pôle urbain,Commerce Autres,pas d'actionnaire,SARL,1.0,0
+8651,GALS,67,24,0,0.0,8-10,0.967032967,0.0,3.1023423167,0.0,0.0,22,Pôle urbain,Commerce de gros et intermédiaires du commerce,pas d'actionnaire,Société par actions simplifiée,,0
+10381,GPVL,91,10,0,0.0,8-10,1.0,0.1989590751,2.4600072083,0.199,,20,Pôle urbain,Industrie manufacturière : Métallurgie. travail des métaux,pas d'actionnaire,SARL,1.0,0
+12284,GCA,87,16,0,0.0,8-10,0.725,1.0,3.1284522369,1.0,2.0,18,Pôle urbain,Santé et action sociale. services sociaux. éducation. autres,pas d'actionnaire,SARL,0.0,0
+12929,GPVL,37,17,0,0.0,11-13,0.8626373626,0.1431793007,2.8588816272,0.201,1.0,18,Pôle urbain,Construction : Travaux divers. Menuiserie. Miroiterie,pas d'actionnaire,SARL,1.0,0
+13834,GGE,21,17,0,0.0,8-10,0.9811320755,0.1624109451,3.6229106061,0.212,,17,Pôle urbain,Hotels et restaurants,entreprise,Societe anonyme,,0
+13985,GNE,59,38,0,0.0,,0.9829059829,0.1368656446,3.7186636462,0.192,,17,Commune monopolarisée,Industrie alimentaire. bois.cuir,entreprise,Société par actions simplifiée,1.0,0
+14346,GRAA,74,11,0,0.0,8-10,0.8520871143,0.2037515896,2.9228027017,0.201,2.0,17,Pôle urbain,Services. Location. Immobilier,pas d'actionnaire,Société par actions simplifiée,1.0,0
+15699,GAM,13,18,0,0.0,8-10,0.8113207547,0.0,3.3859277875,0.0,0.0,16,Pôle urbain,Industrie manufacturière : Métallurgie. travail des métaux,entreprise,Société par actions simplifiée,,0
+15870,GPVL,80,106,0,0.0,8-10,0.9532846715,-1.009060023,2.9008662403,0.0,0.0,16,Espace à dominante rurale,Services. Location. Immobilier,entreprise,Société par actions simplifiée,,0
+16510,GRAA,3,100,0,0.0,8-10,1.0,0.1789304222,3.7234516477,0.186,,15,Pôle urbain,Commerce de gros et intermédiaires du commerce,entreprise,Société en nom collectif,1.0,0
+17501,GSUD,30,51,0,0.0,8-10,0.9126853377,-1.449275362,3.8779008043,0.0,0.0,14,Espace à dominante rurale,Services. Location. Immobilier,pas d'actionnaire,SARL,0.0,0
+17619,GPVL,78,12,0,0.0,8-10,0.9960707269,0.4166666667,3.7440586673,0.0,0.0,14,Pôle urbain,Industrie alimentaire. bois.cuir,entreprise,Société en nom collectif,0.0,0
+18069,GCM,76,18,0,0.0,8-10,0.1337172105,-0.993055556,2.5091838835,0.0,0.0,14,Pôle urbain,Services. Location. Immobilier,entreprise,SARL,0.0,0
+19107,GOC,32,450,0,0.0,7,0.8414536385,0.1567475399,2.6302145857,0.162,,13,Espace à dominante rurale,Industrie alimentaire. bois.cuir,pas d'actionnaire,Société par actions simplifiée,,0
+20624,GPVL,77,15,0,0.0,8-10,0.0833333333,1.0,2.376314223,0.0,0.0,11,Pôle urbain,Industrie manufacturière : Autres,entreprise,SARL,0.0,0
+20818,GCA,33,27,0,0.0,8-10,0.3098591549,0.1678719165,2.7173379998,0.421,2.0,11,Pôle urbain,Hotels et restaurants,pas d'actionnaire,SARL,0.0,0
+20833,GAM,6,12,0,0.0,8-10,0.9890710383,0.1318096582,3.6988351013,0.171,2.0,11,Pôle urbain,Hotels et restaurants,pas d'actionnaire,SARL,1.0,0
+20921,GRAA,1,99,0,0.0,14,-11.0,0.2038644828,2.5639248978,0.112,0.0,11,Pôle urbain,Commerce de gros et intermédiaires du commerce,entreprise,Société par actions simplifiée,0.0,0
+21618,GRAA,74,15,0,0.0,8-10,0.7283406755,0.1674399683,3.8577913688,-0.118,0.0,10,Commune multipolarisée,Industrie manufacturière : Métallurgie. travail des métaux,personne physique,Société par actions simplifiée,,0
+23408,GCA,33,15,0,0.0,8-10,0.9928122192,-0.25,3.5390183268,0.0,0.0,8,Commune monopolarisée,Industrie alimentaire. bois.cuir,entreprise,SARL,0.0,0
+23521,GSUD,84,10,0,0.0,8-10,0.2814258912,0.1531780365,3.5281170072,0.182,0.0,8,Pôle urbain,Commerce Autres,famille,Société par actions simplifiée,,0
+24195,GRAA,42,17,0,0.0,14,0.9950248756,0.1833397785,2.3711367242,0.133,0.0,8,Pôle urbain,Industrie manufacturière : Autres,entreprise,Société par actions simplifiée,,0
+24211,GRAA,63,62,0,0.0,8-10,0.6405451448,0.1568712266,2.4810881078,0.19,,8,Pôle urbain,Construction : Travaux divers. Menuiserie. Miroiterie,personne physique,SARL,1.0,0
+24544,GRAA,69,10,0,0.0,8-10,0.5604395604,0.1692048908,3.0631425601,0.208,0.0,7,Pôle urbain,Industrie manufacturière : Autres,pas d'actionnaire,SARL,1.0,0
+24726,GCA,86,26,0,0.0,8-10,0.0406006674,0.1363636364,2.7902451574,0.0,0.0,7,Pôle urbain,Services. Location. Immobilier,pas d'actionnaire,Société par actions simplifiée,,1
+25181,GOC,64,10,0,0.0,8-10,0.5690140845,-0.634146341,3.172232433,0.0,0.0,7,Espace à dominante rurale,Services. Location. Immobilier,pas d'actionnaire,Societe anonyme,0.0,0
+25253,GCA,86,97,0,0.0,8-10,1.0,0.1244910029,2.4241685771,-0.058,0.0,7,Pôle urbain,Industrie manufacturière : Autres,entreprise,Société par actions simplifiée,,0
+25477,GCA,24,10,0,0.0,8-10,0.2756183746,0.2,3.2448514491,0.111,-2.0,6,Espace à dominante rurale,Construction : Travaux divers. Menuiserie. Miroiterie,personne physique,SARL,1.0,0
+25893,GAM,13,10,0,0.0,8-10,0.9512428298,0.1940478724,3.067190534,0.158,-2.0,6,Commune monopolarisée,Commerce de gros et intermédiaires du commerce,entreprise,Société par actions simplifiée,,0
+26490,GGE,39,11,0,0.0,8-10,0.9714285714,0.1705045432,3.6978240645,0.0,0.0,5,Espace à dominante rurale,Industrie manufacturière : Autres,pas d'actionnaire,Societe anonyme,0.0,0
+26515,GPVL,45,10,0,0.0,8-10,0.9487951807,0.1449252102,3.7717168595,0.0,0.0,5,Pôle urbain,Hotels et restaurants,pas d'actionnaire,SARL,0.0,0
+27418,GCA,87,17,0,0.0,8-10,0.9756097561,0.19019843,2.500173107,0.0,0.0,4,Commune multipolarisée,Industrie manufacturière : Métallurgie. travail des métaux,entreprise,Société par actions simplifiée,,0
+27419,GCA,33,39,0,0.0,8-10,0.9756097561,0.1557189501,2.700381832,-0.513,0.0,4,Pôle urbain,Industrie manufacturière : Métallurgie. travail des métaux,entreprise,Société par actions simplifiée,,0
+27422,GGE,57,18,0,0.0,8-10,0.9756097561,0.1919775543,3.5703451936,0.0,0.0,4,Pôle urbain,Industrie manufacturière : Métallurgie. travail des métaux,entreprise,Société par actions simplifiée,,0
+27593,GAM,13,18,0,0.0,8-10,0.8024983847,0.1321427161,2.7410629905,0.211,0.0,3,Pôle urbain,Industrie manufacturière : Autres,personne physique,Societe anonyme,,0
+27803,GCA,86,22,0,0.0,11-13,0.3940988411,0.15831226,3.853776823,0.206,,3,Commune monopolarisée,Commerce de gros et intermédiaires du commerce,pas d'actionnaire,Société par actions simplifiée,1.0,0
+28240,GGE,90,17,0,0.0,8-10,0.9130434783,-1.230769231,2.9687954641,0.0,0.0,44,Pôle urbain,Industrie manufacturière : Autres,pas d'actionnaire,Societe anonyme,,0
+29842,GRAA,69,49,0,0.0,8-10,0.4320466425,-0.726169844,3.5511336639,0.0,0.0,41,Espace à dominante rurale,Commerce de gros et intermédiaires du commerce,entreprise,Société par actions simplifiée,,0
+29952,GRAA,69,13,0,0.0,8-10,0.9791765263,0.1111111111,3.2782316236,0.0,0.0,51,Espace à dominante rurale,Commerce de gros et intermédiaires du commerce,entreprise,Société par actions simplifiée,,0
+30015,GNE,59,150,0,0.0,8-10,1.0,0.1335342634,3.663733159,0.0,0.0,39,Pôle urbain,Commerce Autres,entreprise,Société par actions simplifiée,,0
+30572,GAM,83,11,0,0.0,8-10,0.9750623441,0.0,2.556965862,0.0,0.0,36,Pôle urbain,Commerce Autres,pas d'actionnaire,SARL,0.0,0
+31150,GAM,13,27,0,0.0,8-10,0.4906832298,0.1353174593,2.6846654042,0.0,0.0,43,Pôle urbain,Transport,entreprise,Societe anonyme,,0
+32041,GRAA,69,42,0,0.0,8-10,0.9470711297,0.1006289308,3.4149087037,0.0,0.0,53,Pôle urbain,Industrie manufacturière : Métallurgie. travail des métaux,famille,Société par actions simplifiée,,0
+32094,GRAA,69,18,0,0.0,8-10,0.7077453747,56.571428571,3.6902276869,0.0,0.0,51,Pôle urbain,Industrie manufacturière : Autres,pas d'actionnaire,SARL,0.0,0
+32967,GPVL,37,22,0,1.0,11-13,0.752865434137222,0.141720687661832,2.81309468194737,0.170394643450858,1.0,18,Pôle urbain,Construction : Travaux divers. Menuiserie. Miroiterie,pas d'actionnaire,SARL,1.0,0
+33628,GRAA,42,21,0,1.0,,1.05305224573571,0.162364823828715,2.66452737169263,0.138217130094121,-2.0,8,Pôle urbain,Industrie manufacturière : Autres,entreprise,Société par actions simplifiée,,0
+35360,GCA,87,18,0,1.0,8-10,0.668666120331174,0.918399577456344,3.00991684348284,1.0175759491151,2.0,17,Pôle urbain,Santé et action sociale. services sociaux. éducation. autres,pas d'actionnaire,SARL,0.0,0
+35845,GPVL,45,10,0,1.0,8-10,0.904018507283397,0.169899872110161,3.80686554585138,0.0,0.0,6,Pôle urbain,Hotels et restaurants,pas d'actionnaire,SARL,0.0,0
+37204,GNE,59,48,0,1.0,,0.97648749896348,0.126098602972465,4.07070424427377,0.19659673880475,,15,Commune multipolarisée,Industrie alimentaire. bois.cuir,entreprise,Société par actions simplifiée,1.0,1
+37773,GRAA,69,14,0,1.0,,0.888264812461551,0.109430812618954,3.06726805562518,0.0,0.0,45,Espace à dominante rurale,Commerce de gros et intermédiaires du commerce,entreprise,Société par actions simplifiée,,0
+39170,GOC,32,516,0,1.0,7,0.880290202977999,0.143355632337438,2.61069572973838,0.154121818684222,,15,Espace à dominante rurale,Industrie alimentaire. bois.cuir,pas d'actionnaire,Société par actions simplifiée,,0
+39715,GPVL,77,19,0,1.0,8-10,0.0781025673426033,1.13603115315908,2.02922408310677,0.0,0.0,13,Pôle urbain,Industrie manufacturière : Autres,entreprise,SARL,0.0,0
+40356,GAM,83,12,0,1.0,8-10,0.910455398181647,0.0,2.51338480036975,0.0,0.0,40,Commune multipolarisée,Commerce Autres,pas d'actionnaire,SARL,0.0,0
+40722,GGE,39,11,0,1.0,8-10,1.06955616651,0.177819316323201,3.47252158319999,0.0,0.0,6,Espace à dominante rurale,Industrie manufacturière : Autres,pas d'actionnaire,Societe anonyme,0.0,0
+40909,GRAA,69,14,0,1.0,8-10,0.425118061187603,10.7289418579076,2.99513191090738,0.0,-2.0,39,Commune multipolarisée,Services. Location. Immobilier,entreprise,Société en nom collectif,0.0,0
+40983,GSUD,30,66,0,1.0,8-10,0.976466130281027,-1.48014016456154,4.21054610969666,0.0,0.0,15,Espace à dominante rurale,Services. Location. Immobilier,personne physique,SARL,0.0,0
+42148,GRAA,38,22,0,1.0,8-10,0.979730637967331,0.656799556946626,4.3686258419174,0.0,0.0,27,Pôle urbain,Commerce Autres,pas d'actionnaire,SARL,1.0,0
+42162,GOC,64,12,0,1.0,8-10,0.636536179195253,-0.587545416909063,3.48748689281355,0.0,0.0,8,Commune multipolarisée,Services. Location. Immobilier,pas d'actionnaire,Societe anonyme,0.0,0
+42507,GGE,57,20,0,1.0,8-10,1.10683897469361,0.201209659170772,3.71750071890168,0.0,0.0,5,Pôle urbain,Industrie manufacturière : Métallurgie. travail des métaux,entreprise,Société par actions simplifiée,,0
+42526,GAM,13,19,0,1.0,8-10,0.8620270813419,0.0,3.74845074959042,0.0,0.0,20,Pôle urbain,Industrie manufacturière : Métallurgie. travail des métaux,entreprise,Société par actions simplifiée,,0
+45019,GRAA,1,113,0,1.0,14,-10.9011623758982,0.199301064570048,2.80867518445263,0.0911632045674734,0.0,11,Pôle urbain,Commerce de gros et intermédiaires du commerce,entreprise,Société par actions simplifiée,1.0,1
+46004,GAM,13,22,0,1.0,8-10,0.883029886976323,0.138503190914672,2.946303248991,0.213207147765343,0.0,4,Pôle urbain,Industrie manufacturière : Autres,personne physique,Societe anonyme,,0
+46762,GCA,33,35,0,1.0,8-10,0.30561602042926,0.169227192406996,2.68590483804795,0.397157351580289,2.0,11,Pôle urbain,Hotels et restaurants,pas d'actionnaire,SARL,0.0,0
+47030,GCA,86,27,0,1.0,11-13,0.459226164665102,0.159272464698813,3.36990687646521,0.198644766626317,-2.0,4,Commune monopolarisée,Santé et action sociale. services sociaux. éducation. autres,pas d'actionnaire,Société par actions simplifiée,1.0,0
+48135,GNE,59,36,0,1.0,8-10,0.282492895835521,0.142654629429959,2.60078850971337,0.0,0.0,33,Pôle urbain,Commerce de gros et intermédiaires du commerce,entreprise,Société par actions simplifiée,,0
+48301,GCA,86,105,0,1.0,8-10,1.00339108902263,0.101368780507993,2.51455688055786,-0.0603737488786018,-2.0,8,Pôle urbain,Industrie manufacturière : Autres,entreprise,Société par actions simplifiée,,0
+49310,GOC,31,10,0,1.0,8-10,0.444998653213955,0.146280661387321,3.22413377549844,-0.358079938564554,-2.0,33,Espace à dominante rurale,Hotels et restaurants,pas d'actionnaire,SARL,1.0,0
+49597,GCA,86,28,0,1.0,8-10,0.0412325821501158,0.153621751634185,2.81377577071725,0.0,0.0,8,Pôle urbain,Santé et action sociale. services sociaux. éducation. autres,pas d'actionnaire,Société par actions simplifiée,,1
+50749,GCA,33,19,0,1.0,8-10,1.0111869796038,-0.25122860565837,3.26916590317316,0.0,0.0,11,Commune monopolarisée,Industrie alimentaire. bois.cuir,entreprise,SARL,0.0,0
+51930,GAM,13,127,0,1.0,8-10,0.839355732000465,0.744718267884583,2.71480432603591,0.0,0.0,31,Pôle urbain,Santé et action sociale. services sociaux. éducation. autres,pas d'actionnaire,SARL,0.0,0
+52365,GPVL,77,18,0,1.0,8-10,0.0697356265542295,1.04746530934755,2.02550750543066,0.0,0.0,11,Pôle urbain,Industrie manufacturière : Autres,entreprise,SARL,0.0,0
+52523,GCA,33,33,0,1.0,8-10,0.373274578954261,0.177656234460754,2.76885328877465,0.428261198535949,2.0,11,Pôle urbain,Hotels et restaurants,pas d'actionnaire,SARL,0.0,0
+52830,GSUD,30,56,0,1.0,8-10,1.13385063456232,-1.65249235015026,3.75496933232613,0.0,0.0,15,Espace à dominante rurale,Services. Location. Immobilier,pas d'actionnaire,SARL,0.0,0
+53112,GRAA,69,16,0,1.0,8-10,1.01154727885698,0.106359068739311,3.20529766189571,0.0,-2.0,52,Espace à dominante rurale,Commerce de gros et intermédiaires du commerce,entreprise,Société par actions simplifiée,,0
+53318,GRAA,42,18,0,1.0,14,1.0186704871117,0.186467894142674,2.5927543799836,0.135699308134782,0.0,8,Pôle urbain,Commerce Autres,entreprise,Société par actions simplifiée,,0
+53462,GOC,64,10,0,1.0,8-10,1.03170360786827,0.608944916086409,2.39999264066869,0.0,0.0,29,Commune monopolarisée,Services. Location. Immobilier,pas d'actionnaire,SARL,0.0,0
+54239,GCM,76,22,0,1.0,8-10,0.128439288261071,-0.776700305823703,2.6295656010114,0.0,0.0,13,Pôle urbain,Services. Location. Immobilier,entreprise,SARL,0.0,0
+55152,GPVL,77,11,0,1.0,8-10,1.02619891951549,-1.07014825976196,3.4324510584644,0.0,0.0,30,Commune monopolarisée,Construction : Travaux divers. Menuiserie. Miroiterie,pas d'actionnaire,SARL,0.0,0
+56377,GSUD,84,12,0,1.0,8-10,0.271161349143663,0.128680159797426,3.08670265649843,0.222065067133423,0.0,8,Pôle urbain,Commerce Autres,famille,Société par actions simplifiée,,0
+56435,GRAA,38,22,0,1.0,8-10,0.944587082714274,0.851201240216641,4.11918643817927,0.0,0.0,30,Pôle urbain,Commerce Autres,pas d'actionnaire,SARL,1.0,0
+56904,GAM,13,18,0,1.0,8-10,0.660157853507496,0.0,3.44532732757737,0.0,0.0,17,Pôle urbain,Industrie manufacturière : Métallurgie. travail des métaux,entreprise,Société par actions simplifiée,,0
+57171,GAM,13,22,0,1.0,8-10,0.673975297599349,0.124900329127565,2.57318541743466,0.210530030501207,0.0,5,Pôle urbain,Industrie manufacturière : Autres,entreprise,Societe anonyme,,0
+57840,GRAA,69,22,0,1.0,8-10,0.72496068946281,49.8064087613696,3.30666557859905,0.0,0.0,49,Pôle urbain,Industrie manufacturière : Autres,pas d'actionnaire,SARL,0.0,0
+58563,GOC,32,461,0,1.0,7,0.983755020712251,0.141472758071106,2.60797615002,0.168999376797318,,14,Espace à dominante rurale,Industrie alimentaire. bois.cuir,pas d'actionnaire,Société par actions simplifiée,,0
+58594,GCA,33,39,0,1.0,8-10,1.08135988195212,0.156327196335725,2.91659390229351,-0.604564770949627,0.0,5,Pôle urbain,Industrie manufacturière : Métallurgie. travail des métaux,entreprise,Société par actions simplifiée,,0
+60284,GOC,31,10,0,1.0,8-10,0.48509307060233,0.142381327118851,2.89689178576724,-0.324441544330172,-2.0,34,Espace à dominante rurale,Hotels et restaurants,pas d'actionnaire,SARL,1.0,0
+61336,GPVL,80,130,0,1.0,8-10,0.816908275927576,-0.991517027455921,2.80146534016555,0.0,0.0,18,Espace à dominante rurale,Commerce Autres,entreprise,Société par actions simplifiée,,0
+61541,GCA,86,33,0,1.0,8-10,0.0450846629192689,0.154371618345525,2.23287662077275,0.0,0.0,7,,Services. Location. Immobilier,pas d'actionnaire,Société par actions simplifiée,,1
+62142,GNE,59,40,0,1.0,1-6,0.963417707031195,0.136706385575954,3.38238326655234,0.157710503335309,,18,Commune monopolarisée,Industrie alimentaire. bois.cuir,entreprise,Société par actions simplifiée,1.0,0
+62303,GALS,67,28,0,1.0,8-10,0.88702435804901,0.0,3.3362368885174,0.0,0.0,21,Pôle urbain,Commerce de gros et intermédiaires du commerce,pas d'actionnaire,Société par actions simplifiée,,0
+63320,GGE,21,21,0,1.0,8-10,0.951029905671117,0.14248306575967,3.97532734794784,0.191557261223906,,19,Pôle urbain,Hotels et restaurants,entreprise,Societe anonyme,,0
+63340,GAM,6,14,0,1.0,8-10,1.18339549866129,0.133377189212813,3.44842316641231,0.174465316668365,2.0,13,Pôle urbain,Hotels et restaurants,pas d'actionnaire,SARL,1.0,0
+63592,GCA,86,26,0,1.0,11-13,0.362276811751918,0.195336736313875,3.74455873284946,0.226166247716391,,4,Commune monopolarisée,Commerce de gros et intermédiaires du commerce,pas d'actionnaire,Société par actions simplifiée,1.0,0
+63779,GGE,90,21,0,1.0,8-10,0.940216729282498,-1.15189900181634,2.61717916906813,0.0,0.0,49,Pôle urbain,Industrie manufacturière : Autres,entreprise,Societe anonyme,,0
+65860,GGE,39,13,0,1.0,8-10,0.949783981225077,0.173926898066603,3.69402387746818,0.0,0.0,6,Espace à dominante rurale,Industrie manufacturière : Autres,pas d'actionnaire,Societe anonyme,0.0,0
+65865,GRAA,1,123,0,1.0,14,-10.1682437490165,0.229044365342565,2.40257850769163,0.108551118318311,0.0,12,Pôle urbain,Commerce de gros et intermédiaires du commerce,entreprise,Société par actions simplifiée,0.0,0
+65892,GOC,64,11,0,1.0,8-10,0.544658422640958,-0.628915820463328,2.81452140775465,0.0,-2.0,8,Espace à dominante rurale,Services. Location. Immobilier,pas d'actionnaire,Societe anonyme,0.0,0
+66362,GRAA,69,59,0,1.0,8-10,0.421517698580766,-0.697305616427376,3.58816627679879,0.0,0.0,39,Espace à dominante rurale,Commerce de gros et intermédiaires du commerce,entreprise,Société par actions simplifiée,,0
+66979,GRAA,74,15,0,1.0,8-10,0.698922888571294,0.145067097064064,3.99424825807193,-0.119383153000901,0.0,10,Commune multipolarisée,Industrie manufacturière : Métallurgie. travail des métaux,personne physique,Société par actions simplifiée,,0
+67270,GNE,59,36,0,1.0,8-10,0.262545853646834,0.162541616106363,3.09252704502817,0.0,0.0,30,Pôle urbain,Commerce de gros et intermédiaires du commerce,entreprise,Société par actions simplifiée,,0
+67622,GRAA,69,46,0,1.0,8-10,0.998860251368346,0.0799470998131116,3.42886620439581,0.0,0.0,53,Pôle urbain,Industrie manufacturière : Métallurgie. travail des métaux,famille,Société par actions simplifiée,,0
+67640,GCA,33,12,0,1.0,8-10,0.766144651138631,0.355605879821043,4.35136582262444,0.0,0.0,26,Pôle urbain,Commerce de gros et intermédiaires du commerce,pas d'actionnaire,SARL,0.0,0
+67710,GCA,87,17,0,1.0,8-10,0.392304861476725,0.236336746260425,4.11837419856833,0.0,0.0,33,Pôle urbain,Hotels et restaurants,pas d'actionnaire,SARL,0.0,0
+68010,GPVL,37,17,0,1.0,11-13,0.897589764187904,0.150850454280479,3.20090545182131,0.19214966127622,1.0,22,Pôle urbain,Construction : Travaux divers. Menuiserie. Miroiterie,entreprise,SARL,1.0,0
+69949,GRAA,69,14,0,1.0,8-10,0.540197238575128,7.98993279608216,3.91351878458371,0.0,0.0,36,Pôle urbain,Services. Location. Immobilier,entreprise,Société en nom collectif,0.0,0
+72292,GAM,83,12,0,1.0,8-10,1.07037362484351,0.0,2.48981438815274,0.0,3.0,38,Pôle urbain,Commerce Autres,pas d'actionnaire,SARL,0.0,0
+72441,GAM,13,138,0,1.0,8-10,1.07439027355574,0.808186909890586,3.57413967982853,0.0,0.0,28,Pôle urbain,Santé et action sociale. services sociaux. éducation. autres,pas d'actionnaire,SARL,0.0,1
+72663,GPVL,78,14,0,1.0,8-10,1.09646505381838,0.381996845533502,3.92114310691132,0.0,0.0,15,Pôle urbain,Industrie alimentaire. bois.cuir,entreprise,Société en nom collectif,1.0,0
+72919,GPVL,77,11,0,1.0,7,1.01511633940309,-0.966755974130897,2.99667272086529,0.0,0.0,27,Commune monopolarisée,Construction : Travaux divers. Menuiserie. Miroiterie,pas d'actionnaire,SARL,0.0,0
+73197,GCA,33,31,0,1.0,8-10,0.333429944587651,0.193954214057482,2.43530428268998,0.420426249695053,2.0,13,Pôle urbain,Hotels et restaurants,pas d'actionnaire,SARL,0.0,0
+73460,GCA,33,49,0,1.0,8-10,1.05326768772522,0.164622907232867,2.67612066166507,-0.449542743387997,3.0,4,Pôle urbain,Industrie manufacturière : Métallurgie. travail des métaux,entreprise,Société par actions simplifiée,,0
+73527,GCA,87,20,0,1.0,8-10,0.374858305240321,0.186317243857062,3.61524000672124,0.0,0.0,27,Pôle urbain,Hotels et restaurants,pas d'actionnaire,SARL,0.0,1
+73754,GPVL,37,19,0,1.0,11-13,0.791816859749071,0.137760468532252,3.18635422136233,0.237991538023343,1.0,18,Pôle urbain,Construction : Travaux divers. Menuiserie. Miroiterie,pas d'actionnaire,SARL,1.0,0
+74503,GAM,13,21,0,1.0,8-10,0.851066662244949,0.0,3.31372127221579,0.0,3.0,15,Pôle urbain,Industrie manufacturière : Métallurgie. travail des métaux,entreprise,Société par actions simplifiée,,0
+75012,GAM,13,29,0,1.0,8-10,0.445306083081743,0.133824825377139,2.65912284622741,0.0,0.0,50,Pôle urbain,Transport,entreprise,Societe anonyme,,0
+77882,GCA,86,24,0,1.0,11-13,0.408526749873763,0.187624424510244,4.50653287015935,0.204932308089024,,4,Commune monopolarisée,Commerce de gros et intermédiaires du commerce,pas d'actionnaire,Société par actions simplifiée,1.0,0
+78153,GOC,31,9,0,1.0,8-10,0.520207494760506,0.16558627852007,2.69015108165495,-0.29603104548444,-2.0,37,Espace à dominante rurale,Hotels et restaurants,pas d'actionnaire,SARL,1.0,0
+78728,GGE,90,18,0,1.0,8-10,0.754360702431115,-1.19920215618141,3.36990087211514,0.0,0.0,42,Pôle urbain,Industrie manufacturière : Autres,pas d'actionnaire,Societe anonyme,,0
+79503,GPVL,91,12,0,1.0,8-10,0.90166683324321,0.204816490590217,2.8161535757904,0.215088412625204,,18,Pôle urbain,Industrie manufacturière : Métallurgie. travail des métaux,pas d'actionnaire,SARL,1.0,0
+80038,GRAA,3,101,0,1.0,8-10,1.03169753441325,0.165507307068688,3.94672180576324,0.182791655288803,,15,Pôle urbain,Commerce de gros et intermédiaires du commerce,entreprise,Société en nom collectif,1.0,0
+81486,GGE,39,13,0,1.0,7,1.07784007193191,0.1579343035068,2.79460230483978,0.0,0.0,7,Espace à dominante rurale,Construction : Travaux divers. Menuiserie. Miroiterie,pas d'actionnaire,Societe anonyme,0.0,0
+81643,GGE,57,18,0,1.0,8-10,1.01315617163987,0.195563068241188,2.88706231359801,0.0,0.0,5,Pôle urbain,Industrie manufacturière : Métallurgie. travail des métaux,entreprise,Société par actions simplifiée,,0
+82287,GCA,24,10,0,1.0,8-10,0.25704218609328,0.211595301933125,4.17197854245043,0.102615088313756,-2.0,7,Espace à dominante rurale,Construction : Travaux divers. Menuiserie. Miroiterie,personne physique,SARL,1.0,0
+82580,GSUD,30,59,0,1.0,8-10,0.962188142770965,-1.2882280747365,3.36964881361484,0.0,0.0,14,Espace à dominante rurale,Services. Location. Immobilier,pas d'actionnaire,SARL,0.0,0
+83146,GRAA,38,23,0,1.0,8-10,0.776282345265885,0.634258552257455,3.22225186611764,0.0,0.0,25,Pôle urbain,Commerce Autres,pas d'actionnaire,SARL,1.0,0
+83191,GCA,33,18,0,1.0,8-10,1.13198532978975,-0.234878004792442,3.31346902500697,0.0,0.0,9,Commune monopolarisée,Industrie alimentaire. bois.cuir,entreprise,SARL,0.0,0
+83312,GRAA,69,15,0,1.0,8-10,0.486476879860144,8.75804681223335,2.66768890782717,0.0,0.0,34,Pôle urbain,Services. Location. Immobilier,entreprise,Société en nom collectif,0.0,0
+83363,GOC,64,11,0,1.0,8-10,0.914970066656189,0.559870079656856,2.27888550730864,0.0,3.0,29,Commune monopolarisée,Services. Location. Immobilier,pas d'actionnaire,SARL,0.0,0
+83584,GPVL,77,19,0,1.0,8-10,0.0882035434289803,0.908559862428169,2.62328878296602,0.0,0.0,13,Pôle urbain,Industrie manufacturière : Autres,entreprise,SARL,0.0,0
+84398,GRAA,69,14,0,1.0,8-10,0.951091133929889,0.130213357429322,3.45814136753503,0.0,0.0,51,Espace à dominante rurale,Commerce de gros et intermédiaires du commerce,entreprise,Société par actions simplifiée,,0
+85458,GPVL,45,12,0,1.0,7,1.06260217215454,0.125074732013,4.06211835656381,0.0,0.0,6,Pôle urbain,Hotels et restaurants,pas d'actionnaire,SARL,0.0,0
+85723,GAM,6,12,0,1.0,8-10,0.95572412782747,0.117330927836623,3.20778563879276,0.196137607199774,2.0,11,Pôle urbain,Hotels et restaurants,pas d'actionnaire,SARL,1.0,0
+85838,GNE,59,163,0,1.0,8-10,1.03106465834036,0.118804818922677,3.73523428322965,0.0,0.0,42,Pôle urbain,Commerce Autres,entreprise,Société par actions simplifiée,,0
+86209,GCA,86,33,0,1.0,8-10,0.041488803953255,0.128663335673285,2.78697905850174,0.0,0.0,8,Pôle urbain,Services. Location. Immobilier,pas d'actionnaire,Société par actions simplifiée,,1
+87110,GOC,64,11,0,1.0,8-10,0.578874491075461,-0.630899598700431,3.22974602974178,0.0,0.0,7,Espace à dominante rurale,Services. Location. Immobilier,pas d'actionnaire,Societe anonyme,0.0,0
+89472,GRAA,69,21,0,1.0,8-10,0.755948494103836,63.1850413408647,3.68638557169702,0.0,0.0,54,Pôle urbain,Industrie manufacturière : Autres,pas d'actionnaire,SARL,0.0,0
+89985,GRAA,69,14,0,1.0,8-10,1.05490353533894,0.104626632994003,3.41334664980626,0.0,0.0,49,Espace à dominante rurale,Commerce de gros et intermédiaires du commerce,entreprise,Société par actions simplifiée,,0
+90106,GGE,57,22,0,1.0,8-10,0.989917002944521,0.187038867345193,3.22390512648484,0.0,0.0,5,Pôle urbain,Industrie manufacturière : Métallurgie. travail des métaux,entreprise,Société par actions simplifiée,,0
+90670,GRAA,3,104,0,1.0,8-10,0.978118793545329,0.166391132593786,4.05246145729869,0.16557561670319,,15,Pôle urbain,Commerce de gros et intermédiaires du commerce,entreprise,Société en nom collectif,1.0,0
+90992,GAM,6,14,0,1.0,8-10,1.03945740423834,0.132060300025734,3.39901261709221,0.171894958633152,2.0,11,Pôle urbain,Hotels et restaurants,pas d'actionnaire,SARL,1.0,0
+91416,GRAA,69,54,0,1.0,8-10,1.01036220795954,0.112303882693487,3.51832404081556,0.0,0.0,50,Pôle urbain,Industrie manufacturière : Métallurgie. travail des métaux,famille,Société par actions simplifiée,,0
+94824,GOC,31,9,0,1.0,8-10,0.418061362645749,0.150520489072013,2.55821265318343,-0.370939537440751,-2.0,36,Espace à dominante rurale,Hotels et restaurants,pas d'actionnaire,SARL,1.0,0
+95117,GRAA,69,21,0,1.0,8-10,0.675260318434712,55.4673984996933,2.90238577102333,0.0,0.0,55,Pôle urbain,Industrie manufacturière : Autres,pas d'actionnaire,SARL,0.0,0
+95793,GGE,39,12,0,1.0,8-10,1.017029338373,0.192279341115534,3.53826683102777,0.0,0.0,7,Espace à dominante rurale,Industrie manufacturière : Autres,pas d'actionnaire,Societe anonyme,0.0,0
+97003,GNE,59,39,0,1.0,,0.943094139690118,0.139245883620903,3.12421692445123,0.208756303277844,,17,Commune monopolarisée,Industrie alimentaire. bois.cuir,entreprise,Société par actions simplifiée,1.0,0
+98643,GNE,59,37,0,1.0,8-10,0.259228721136017,0.124244931992497,3.24102510708659,0.0,0.0,26,Pôle urbain,Commerce Autres,entreprise,Société par actions simplifiée,,0
+98705,GRAA,42,17,0,1.0,14,0.999273902831998,0.190048867153625,2.29388611132206,0.114768366671707,0.0,8,Pôle urbain,Industrie manufacturière : Autres,entreprise,Société par actions simplifiée,,0
+98930,GRAA,74,19,0,1.0,8-10,0.724164047556499,0.166523885153385,3.64411996260335,-0.104911418718157,0.0,11,Commune multipolarisée,Industrie manufacturière : Métallurgie. travail des métaux,personne physique,Société par actions simplifiée,,0
+99865,GSUD,30,61,0,1.0,8-10,0.902756497875489,-1.53435022557662,3.78771696964935,0.0,0.0,13,Espace à dominante rurale,Services. Location. Immobilier,pas d'actionnaire,SARL,0.0,0
+100336,GPVL,80,126,0,1.0,8-10,0.957074944873528,-1.03834144062036,2.67044156632985,0.0,0.0,18,Espace à dominante rurale,Services. Location. Immobilier,entreprise,Société par actions simplifiée,,0
+100528,GAM,13,20,0,1.0,8-10,0.847676090239823,0.153028489368693,3.21502449725971,0.172040598719591,0.0,4,Espace à dominante rurale,Industrie manufacturière : Autres,personne physique,Societe anonyme,,0
+101102,GRAA,74,13,0,1.0,8-10,0.903714561949809,0.168143507995238,3.1405664983814,0.21756720732602,2.0,18,Pôle urbain,Services. Location. Immobilier,pas d'actionnaire,Société par actions simplifiée,1.0,0
+101201,GRAA,63,66,0,1.0,8-10,0.617945938998933,0.202779006129662,3.0210668380228,0.179337370805189,,8,Pôle urbain,Construction : Travaux divers. Menuiserie. Miroiterie,personne physique,SARL,1.0,0
+101869,GSUD,84,11,0,1.0,8-10,0.316116813263233,0.155393985417543,3.43441675242241,0.201443315679585,0.0,8,Pôle urbain,Commerce Autres,famille,Société par actions simplifiée,,0
+102185,GRAA,1,117,0,1.0,14,-12.6550138227957,0.227096273209309,2.90835523106299,0.133903511676379,0.0,13,Pôle urbain,Commerce de gros et intermédiaires du commerce,entreprise,Société par actions simplifiée,0.0,0
+102623,GPVL,91,12,0,1.0,8-10,0.929919633694086,0.202085853264586,2.128249356733,0.213115263525605,,23,Pôle urbain,Commerce Autres,pas d'actionnaire,SARL,1.0,0
+102785,GCA,24,10,0,1.0,8-10,0.271871565873968,0.215126906466382,3.14232163809892,0.0986153555232785,-1.0,6,Espace à dominante rurale,Construction : Travaux divers. Menuiserie. Miroiterie,entreprise,SARL,1.0,0
+102808,GCA,86,32,0,1.0,8-10,0.0423743445256781,0.11024372901769,2.4174577894405,0.0,0.0,8,Pôle urbain,Services. Location. Immobilier,pas d'actionnaire,Société par actions simplifiée,,1
+103239,GCA,87,16,0,1.0,8-10,0.822028659203157,0.918990847712015,2.77735988201557,1.109617178087,2.0,20,Pôle urbain,Santé et action sociale. services sociaux. éducation. autres,pas d'actionnaire,SARL,0.0,0
+104555,GAM,13,23,0,1.0,8-10,0.834987151724261,0.0,3.90923725046056,0.0,0.0,19,Pôle urbain,Industrie manufacturière : Métallurgie. travail des métaux,entreprise,Société par actions simplifiée,,0
+104665,GRAA,38,23,0,1.0,8-10,0.969282127935693,0.736448075636144,3.98279420141149,0.0,0.0,25,Pôle urbain,Commerce Autres,pas d'actionnaire,SARL,1.0,0
+104748,GCM,76,21,0,1.0,8-10,0.149119678297724,-0.788612629892091,2.40559928370335,0.0,-1.0,12,Pôle urbain,Services. Location. Immobilier,entreprise,SARL,0.0,0
+105197,GALS,67,31,0,1.0,8-10,0.963112107225603,0.0,2.87662117193268,0.0,0.0,19,Pôle urbain,Commerce de gros et intermédiaires du commerce,pas d'actionnaire,Société par actions simplifiée,,0
+107004,GCA,33,44,0,1.0,8-10,0.948462708590402,0.179850589948636,2.61234297342971,-0.44622388995355,0.0,5,Pôle urbain,Industrie manufacturière : Métallurgie. travail des métaux,entreprise,Société par actions simplifiée,,0
+107875,GCA,86,28,0,1.0,1-6,0.475813804896019,0.167773798863678,3.50220890452374,0.214384682086741,,4,Commune monopolarisée,Commerce de gros et intermédiaires du commerce,pas d'actionnaire,Société par actions simplifiée,1.0,0
+108159,GCA,87,21,0,1.0,8-10,0.366401712527345,0.22785252956348,3.10974245742556,0.0,-1.0,31,Pôle urbain,Commerce Autres,pas d'actionnaire,SARL,0.0,0
