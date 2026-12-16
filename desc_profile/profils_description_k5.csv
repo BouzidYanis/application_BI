@@ -1,0 +1,22 @@
+﻿,1,2,3,4,5
+effectif,19.0,16.0,18.0,21.0,58.0
+ca_total_FL,1991.0,1536.0,2047.0,1951.0,11613.5
+ca_export_FK,1.0,1.0,1.0,1.0,453.0
+endettement,0.256223846338978,0.310529226716437,0.486632606391731,0.30293013455,0.34792991388177297
+evo_benefice,1.36084393770264,-0.117608246702523,0.16374521826198551,0.1900790467030545,0.164968453787612
+ratio_benef,3.46053277912657,1.1764705882,5.07719194450379,3.495488374781005,2.5595516561516254
+evo_effectif,0.0,0.0,0.0,1.48279813276808,0.0
+evo_risque,1.0,0.0,0.0,0.0,0.0
+age,15.0,19.0,22.0,12.0,26.0
+nb_entreprises,17431.0,26891.0,36240.0,4968.0,20556.0
+risque (mode),14,8-10,14,14,14
+type_com (mode),Pôle urbain,Pôle urbain,Pôle urbain,Pôle urbain,Pôle urbain
+type_com (% du mode),66.8,63.7,68.2,67.6,67.6
+activite (mode),Construction : Travaux divers. Menuiserie. Miroiterie,Commerce Autres,Construction : Travaux divers. Menuiserie. Miroiterie,Services. Location. Immobilier,Industrie manufacturière : Autres
+activite (% du mode),16.8,17.5,15.9,22.4,23.9
+actionnaire (mode),pas d'actionnaire,pas d'actionnaire,pas d'actionnaire,pas d'actionnaire,entreprise
+actionnaire (% du mode),55.9,65.2,65.1,61.5,69.9
+forme_jur_simpl (mode),SARL,SARL,SARL,SARL,Société par actions simplifiée
+forme_jur_simpl (% du mode),59.7,52.4,48.4,58.7,60.3
+chgt_dir (mode),0,0,0,0,0
+chgt_dir (% du mode),79.2,80.1,83.8,82.8,71.7

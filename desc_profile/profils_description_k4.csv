@@ -1,0 +1,22 @@
+﻿,1,2,3,4
+effectif,18.0,18.0,57.0,16.0
+ca_total_FL,2070.0,1739.5,11404.0,1581.0
+ca_export_FK,1.0,1.0,440.0,1.0
+endettement,0.47725636161150753,0.25495800487433495,0.340367436483137,0.315771349099902
+evo_benefice,0.2082497482005985,0.336046393509535,0.175577426020839,-0.26769260742656
+ratio_benef,4.968047405040425,3.465057955415335,2.5994486018,0.936109948766705
+evo_effectif,0.0,0.1920078734621155,0.0099388096212796,0.0
+evo_risque,0.0,0.0,0.0,0.0
+age,22.0,10.0,25.0,20.0
+nb_entreprises,38808.0,20374.0,21341.0,25563.0
+risque (mode),14,14,14,8-10
+type_com (mode),Pôle urbain,Pôle urbain,Pôle urbain,Pôle urbain
+type_com (% du mode),67.9,66.9,67.6,63.9
+activite (mode),Construction : Travaux divers. Menuiserie. Miroiterie,Services. Location. Immobilier,Industrie manufacturière : Autres,Commerce Autres
+activite (% du mode),15.7,18.4,23.8,17.2
+actionnaire (mode),pas d'actionnaire,pas d'actionnaire,entreprise,pas d'actionnaire
+actionnaire (% du mode),64.2,60.8,69.7,64.4
+forme_jur_simpl (mode),SARL,SARL,Société par actions simplifiée,SARL
+forme_jur_simpl (% du mode),47.7,66.2,59.9,49.9
+chgt_dir (mode),0,0,0,0
+chgt_dir (% du mode),84.1,74.5,72.1,83.5
