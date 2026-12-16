@@ -1,0 +1,190 @@
+|--- risque <= 10.50
+|   |--- ca_total_FL <= 6367.50
+|   |   |--- age <= 7.50
+|   |   |   |--- evo_risque <= -0.50
+|   |   |   |   |--- evo_effectif <= 1.74
+|   |   |   |   |   |--- evo_benefice <= 2.49
+|   |   |   |   |   |   |--- class: 4
+|   |   |   |   |   |--- evo_benefice >  2.49
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |   |--- evo_effectif >  1.74
+|   |   |   |   |   |--- ratio_benef <= 0.42
+|   |   |   |   |   |   |--- class: 4
+|   |   |   |   |   |--- ratio_benef >  0.42
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |--- evo_risque >  -0.50
+|   |   |   |   |--- evo_benefice <= -0.26
+|   |   |   |   |   |--- evo_effectif <= 0.54
+|   |   |   |   |   |   |--- class: 4
+|   |   |   |   |   |--- evo_effectif >  0.54
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |   |--- evo_benefice >  -0.26
+|   |   |   |   |   |--- evo_effectif <= 0.05
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |--- evo_effectif >  0.05
+|   |   |   |   |   |   |--- class: 2
+|   |   |--- age >  7.50
+|   |   |   |--- evo_risque <= 0.50
+|   |   |   |   |--- evo_benefice <= 1.70
+|   |   |   |   |   |--- evo_effectif <= 0.99
+|   |   |   |   |   |   |--- class: 4
+|   |   |   |   |   |--- evo_effectif >  0.99
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |   |--- evo_benefice >  1.70
+|   |   |   |   |   |--- ratio_benef <= 3.71
+|   |   |   |   |   |   |--- class: 4
+|   |   |   |   |   |--- ratio_benef >  3.71
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |--- evo_risque >  0.50
+|   |   |   |   |--- evo_benefice <= -0.09
+|   |   |   |   |   |--- ratio_benef <= 1.97
+|   |   |   |   |   |   |--- class: 4
+|   |   |   |   |   |--- ratio_benef >  1.97
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |   |--- evo_benefice >  -0.09
+|   |   |   |   |   |--- age <= 29.50
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |--- age >  29.50
+|   |   |   |   |   |   |--- class: 4
+|   |--- ca_total_FL >  6367.50
+|   |   |--- effectif <= 48.50
+|   |   |   |--- ca_export_FK <= 106.00
+|   |   |   |   |--- evo_benefice <= 2.16
+|   |   |   |   |   |--- age <= 6.50
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |--- age >  6.50
+|   |   |   |   |   |   |--- class: 4
+|   |   |   |   |--- evo_benefice >  2.16
+|   |   |   |   |   |--- age <= 15.50
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |--- age >  15.50
+|   |   |   |   |   |   |--- class: 3
+|   |   |   |--- ca_export_FK >  106.00
+|   |   |   |   |--- evo_benefice <= -1.01
+|   |   |   |   |   |--- ca_export_FK <= 5717.00
+|   |   |   |   |   |   |--- class: 4
+|   |   |   |   |   |--- ca_export_FK >  5717.00
+|   |   |   |   |   |   |--- class: 3
+|   |   |   |   |--- evo_benefice >  -1.01
+|   |   |   |   |   |--- effectif <= 19.50
+|   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |--- effectif >  19.50
+|   |   |   |   |   |   |--- class: 3
+|   |   |--- effectif >  48.50
+|   |   |   |--- ca_export_FK <= 10.50
+|   |   |   |   |--- effectif <= 87.50
+|   |   |   |   |   |--- evo_benefice <= -0.12
+|   |   |   |   |   |   |--- class: 4
+|   |   |   |   |   |--- evo_benefice >  -0.12
+|   |   |   |   |   |   |--- class: 3
+|   |   |   |   |--- effectif >  87.50
+|   |   |   |   |   |--- evo_benefice <= -0.88
+|   |   |   |   |   |   |--- class: 4
+|   |   |   |   |   |--- evo_benefice >  -0.88
+|   |   |   |   |   |   |--- class: 3
+|   |   |   |--- ca_export_FK >  10.50
+|   |   |   |   |--- evo_benefice <= -12.84
+|   |   |   |   |   |--- ca_total_FL <= 19362.00
+|   |   |   |   |   |   |--- class: 4
+|   |   |   |   |   |--- ca_total_FL >  19362.00
+|   |   |   |   |   |   |--- class: 3
+|   |   |   |   |--- evo_benefice >  -12.84
+|   |   |   |   |   |--- ca_total_FL <= 9411.00
+|   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |--- ca_total_FL >  9411.00
+|   |   |   |   |   |   |--- class: 3
+|--- risque >  10.50
+|   |--- ca_total_FL <= 6080.50
+|   |   |--- endettement <= 0.34
+|   |   |   |--- age <= 13.50
+|   |   |   |   |--- evo_risque <= -0.50
+|   |   |   |   |   |--- evo_benefice <= 0.05
+|   |   |   |   |   |   |--- class: 4
+|   |   |   |   |   |--- evo_benefice >  0.05
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |   |--- evo_risque >  -0.50
+|   |   |   |   |   |--- evo_effectif <= 0.09
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |--- evo_effectif >  0.09
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |--- age >  13.50
+|   |   |   |   |--- risque <= 13.00
+|   |   |   |   |   |--- evo_benefice <= -0.20
+|   |   |   |   |   |   |--- class: 4
+|   |   |   |   |   |--- evo_benefice >  -0.20
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |   |--- risque >  13.00
+|   |   |   |   |   |--- evo_risque <= 0.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- evo_risque >  0.50
+|   |   |   |   |   |   |--- class: 2
+|   |   |--- endettement >  0.34
+|   |   |   |--- ratio_benef <= 0.88
+|   |   |   |   |--- risque <= 13.00
+|   |   |   |   |   |--- evo_benefice <= 0.77
+|   |   |   |   |   |   |--- class: 4
+|   |   |   |   |   |--- evo_benefice >  0.77
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- risque >  13.00
+|   |   |   |   |   |--- ca_export_FK <= 146.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- ca_export_FK >  146.50
+|   |   |   |   |   |   |--- class: 3
+|   |   |   |--- ratio_benef >  0.88
+|   |   |   |   |--- age <= 10.50
+|   |   |   |   |   |--- evo_effectif <= 0.13
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- evo_effectif >  0.13
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |   |--- age >  10.50
+|   |   |   |   |   |--- ca_export_FK <= 452.50
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- ca_export_FK >  452.50
+|   |   |   |   |   |   |--- class: 1
+|   |--- ca_total_FL >  6080.50
+|   |   |--- ca_export_FK <= 34.50
+|   |   |   |--- effectif <= 50.50
+|   |   |   |   |--- endettement <= 0.32
+|   |   |   |   |   |--- age <= 18.50
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |--- age >  18.50
+|   |   |   |   |   |   |--- class: 3
+|   |   |   |   |--- endettement >  0.32
+|   |   |   |   |   |--- risque <= 13.00
+|   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |--- risque >  13.00
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |--- effectif >  50.50
+|   |   |   |   |--- ca_total_FL <= 8755.00
+|   |   |   |   |   |--- ratio_benef <= 5.72
+|   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |--- ratio_benef >  5.72
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |--- ca_total_FL >  8755.00
+|   |   |   |   |   |--- evo_effectif <= 0.99
+|   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |--- evo_effectif >  0.99
+|   |   |   |   |   |   |--- class: 2
+|   |   |--- ca_export_FK >  34.50
+|   |   |   |--- effectif <= 21.50
+|   |   |   |   |--- ratio_benef <= 4.74
+|   |   |   |   |   |--- ca_export_FK <= 152.50
+|   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |--- ca_export_FK >  152.50
+|   |   |   |   |   |   |--- class: 3
+|   |   |   |   |--- ratio_benef >  4.74
+|   |   |   |   |   |--- ca_total_FL <= 11281.00
+|   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |--- ca_total_FL >  11281.00
+|   |   |   |   |   |   |--- class: 3
+|   |   |   |--- effectif >  21.50
+|   |   |   |   |--- evo_effectif <= 2.81
+|   |   |   |   |   |--- age <= 6.50
+|   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |--- age >  6.50
+|   |   |   |   |   |   |--- class: 3
+|   |   |   |   |--- evo_effectif >  2.81
+|   |   |   |   |   |--- age <= 20.50
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |--- age >  20.50
+|   |   |   |   |   |   |--- class: 3

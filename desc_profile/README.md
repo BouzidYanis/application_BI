@@ -78,6 +78,13 @@ Un histogramme par profil, en nombre de prospects puis en % du profil :
 
 Ces fichiers sont dans `figures_k4/` et `figures_k5/`. `dept` et `code_cr` n'ont pas servi à construire les profils.
 
+## Barres empilées à 100 %
+
+- `empile_code_cr.png` : caisses régionales dans chaque profil ;
+- `empile_dept.png` : 10 départements les plus fréquents et « Autres » dans chaque profil ;
+- `empile_dept_complet.png` : part de chaque profil dans chaque département ;
+- `empile_rdv.png` : rendez-vous acceptés ou non dans chaque profil.
+
 ## Limite
 
 La séparation entre les groupes est faible (score de silhouette de 0,10 à 0,15 selon k). Les profils indiquent des tendances, pas des catégories nettement distinctes.

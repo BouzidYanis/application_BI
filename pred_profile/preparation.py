@@ -1,5 +1,4 @@
 """Préparation des variables, partagée par le notebook et le modèle enregistré."""
-import numpy as np
 import pandas as pd
 
 QUANTI = ["effectif", "ca_total_FL", "ca_export_FK", "endettement",
@@ -18,7 +17,3 @@ def variables(df):
         X[c] = df[c].astype(str)
     return X
 
-
-def log_signe(x):
-    """sign(x) * log(1 + |x|) : réduit le poids des très grandes valeurs."""
-    return np.sign(x) * np.log1p(np.abs(x))
